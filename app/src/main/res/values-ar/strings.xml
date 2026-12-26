@@ -1,0 +1,170 @@
+<resources>
+    <string name="app_name">SnOpX Chat</string>
+
+    <!-- Navigation -->
+    <string name="nav_radar">الرادار</string>
+    <string name="nav_chats">المحادثات</string>
+    <string name="nav_live">البث</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Radar / Discovery -->
+    <string name="radar_title">رادار الوايفاي</string>
+    <string name="radar_subtitle">شبكة محلية وهوتسبوت • بدون إنترنت</string>
+    <string name="radar_your_ip">عنوانك</string>
+    <string name="radar_wifi_connected">الوايفاي متصل</string>
+    <string name="radar_wifi_waiting">اتصل بالوايفاي أو نقطة الاتصال</string>
+    <string name="radar_scan_now">فحص</string>
+    <string name="radar_scanning">جاري البحث…</string>
+    <string name="radar_direct_connect">ربط IP</string>
+    <string name="radar_nearby_friends">الأصدقاء القريبون (%1$d)</string>
+    <string name="radar_empty_title">لا يوجد أصدقاء متصلون بعد</string>
+    <string name="radar_empty_body">افتح تطبيق SnOpX Chat على هاتف صديقك على نفس شبكة الوايفاي أو نقطة الاتصال، أو اتصل عبر عنوان IP.</string>
+    <string name="radar_copied_ip">تم نسخ عنوان IP</string>
+    <string name="radar_connect_dialog_title">الاتصال عبر عنوان IP</string>
+    <string name="radar_connect_ip_label">عنوان صديقك (مثال: 192.168.1.15)</string>
+    <string name="radar_connect_name_label">الاسم المستعار (اختياري)</string>
+    <string name="radar_connect_action">اتصال</string>
+    <string name="radar_invalid_ip">أدخل عنوان IPv4 صحيحاً</string>
+    <string name="radar_ping_ms">%1$d ms</string>
+    <string name="radar_status_online">متاح</string>
+    <string name="radar_status_in_call">في مكالمة</string>
+    <string name="radar_status_sharing">يبث الشاشة</string>
+    <string name="radar_lite_badge">خفيف</string>
+
+    <!-- Actions -->
+    <string name="action_chat">دردشة</string>
+    <string name="action_voice_call">صوت</string>
+    <string name="action_video_call">فيديو</string>
+    <string name="action_share_screen">مشاركة</string>
+    <string name="action_stop_share">إيقاف البث</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_accept">قبول</string>
+    <string name="action_decline">رفض</string>
+    <string name="action_end_call">إنهاء</string>
+    <string name="action_mute">كتم</string>
+    <string name="action_unmute">تفعيل</string>
+    <string name="action_camera_on">الكاميرا</string>
+    <string name="action_camera_off">إيقاف الكام</string>
+    <string name="action_flip_camera">تبديل</string>
+    <string name="action_speaker">مكبر</string>
+    <string name="action_earpiece">سماعة</string>
+    <string name="action_pip_mode">وضع اللعب</string>
+    <string name="action_return_call">العودة</string>
+
+    <!-- Chats -->
+    <string name="chats_title">المحادثات</string>
+    <string name="chats_empty_title">لا توجد محادثات بعد</string>
+    <string name="chats_empty_body">اختر صديقاً من رادار الوايفاي لبدء الدردشة الفورية عبر الشبكة المحلية.</string>
+    <string name="chat_message_hint">اكتب رسالة…</string>
+    <string name="chat_typing">يكتب الآن…</string>
+    <string name="chat_connected">متصل عبر الوايفاي</string>
+    <string name="chat_offline">بانتظار الوايفاي</string>
+    <string name="chat_no_messages">ابدأ الحديث! الرسائل تبقى محلية وسريعة على الوايفاي.</string>
+    <string name="chat_clear_confirm_title">مسح سجل المحادثة؟</string>
+    <string name="chat_clear_confirm_body">سيتم حذف جميع الرسائل المحلية في هذه المحادثة.</string>
+
+    <!-- Live Hub -->
+    <string name="live_title">مركز البث</string>
+    <string name="live_subtitle">مكالمات صوت، فيديو ومشاركة شاشة لايف</string>
+    <string name="live_select_peer">اختر صديقاً</string>
+    <string name="live_no_peer_hint">لا يوجد صديق مكتشف حالياً. استخدم الرادار أو اربط عبر IP.</string>
+    <string name="live_quick_voice">بدء مكالمة صوتية</string>
+    <string name="live_quick_video">بدء مكالمة فيديو</string>
+    <string name="live_quick_screen">بث الشاشة لايف</string>
+    <string name="live_bg_mode_title">ابقَ لايف أثناء اللعب</string>
+    <string name="live_bg_mode_body">يبقي تطبيق SnOpX الصوت والفيديو ومشاركة الشاشة تعمل في الخلفية عبر إشعار دائم ونافذة مصغرة عند الخروج ودخول اللعبة.</string>
+    <string name="live_active_banner">جلسة لايف</string>
+    <string name="live_sharing_you">أنت تشارك شاشتك لايف الآن</string>
+    <string name="live_viewing_peer">تشاهد شاشة %1$s لايف</string>
+    <string name="live_call_ringing">جاري الاتصال بـ %1$s…</string>
+    <string name="live_call_incoming">مكالمة وايفاي واردة</string>
+    <string name="live_call_incoming_video">مكالمة فيديو واردة</string>
+    <string name="live_call_connecting">جاري الربط…</string>
+    <string name="live_call_live">لايف</string>
+    <string name="live_call_ended">انتهت المكالمة</string>
+    <string name="live_call_declined">تم رفض المكالمة</string>
+    <string name="live_call_failed">تعذر الوصول إلى الصديق عبر الوايفاي</string>
+    <string name="live_fps_badge">%1$d FPS</string>
+    <string name="live_kbps_badge">%1$d KB/s</string>
+    <string name="live_cam_waiting">بانتظار فيديو صديقك…</string>
+    <string name="live_voice_active">الصوت يعمل لايف في الخلفية</string>
+    <string name="live_permissions_needed">يرجى السماح بصلاحية الميكروفون والكاميرا للمكالمات.</string>
+    <string name="live_screen_permission_denied">تم إلغاء صلاحية مشاركة الشاشة.</string>
+    <string name="live_pip_unavailable">وضع النافذة المصغرة غير مدعوم على هذا الجهاز.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_profile_section">ملف اللاعب</string>
+    <string name="settings_nickname_label">الاسم الظاهر</string>
+    <string name="settings_device_id">معرّف الجهاز: %1$s</string>
+    <string name="settings_language_section">اللغة</string>
+    <string name="settings_lang_system">لغة الجهاز</string>
+    <string name="settings_lang_ar">العربية (Arabic)</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_fr">Français</string>
+    <string name="settings_lang_es">Español</string>
+    <string name="settings_perf_section">وضع الأداء (للأجهزة الضعيفة)</string>
+    <string name="settings_perf_subtitle">تقليل استهلاك الرام والمعالج ومنع التقطيع داخل الألعاب</string>
+    <string name="perf_ultra_lite_title">فائق الخفة</string>
+    <string name="perf_ultra_lite_desc">أجهزة ضعيفة • صوت 8kHz • فيديو 160×120 • 8fps</string>
+    <string name="perf_balanced_title">متوازن</string>
+    <string name="perf_balanced_desc">قياسي • صوت 16kHz • فيديو 320×240 • 15fps</string>
+    <string name="perf_hd_title">جودة عالية</string>
+    <string name="perf_hd_desc">وايفاي سريع • صوت 24kHz • فيديو 480×360 • 22fps</string>
+    <string name="settings_reduce_anim">تقليل الحركات</string>
+    <string name="settings_reduce_anim_desc">لتوفير البطارية وسرعة أفضل في الأجهزة القديمة</string>
+    <string name="settings_gaming_section">وضع الخلفية والألعاب</string>
+    <string name="settings_auto_pip">نافذة مصغرة تلقائية</string>
+    <string name="settings_auto_pip_desc">إبقاء الفيديو ظاهراً عند الخروج لفتح لعبة</string>
+    <string name="settings_speaker_default">تشغيل مكبر الصوت تلقائياً</string>
+    <string name="settings_speaker_default_desc">إخراج صوت المكالمة من السماعة الخارجية أثناء اللعب</string>
+    <string name="settings_network_section">معلومات الشبكة</string>
+    <string name="settings_ports_info">UDP 45678 / TCP 45679 / البث 45680–45682</string>
+    <string name="settings_clear_all_chats">مسح جميع المحادثات المحلية</string>
+    <string name="settings_saved">تم حفظ الإعدادات</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">المكالمات المباشرة وبث الشاشة</string>
+    <string name="notif_channel_desc">يبقي مكالمات SnOpX Chat شغالة أثناء اللعب أو استخدام تطبيقات أخرى.</string>
+    <string name="notif_call_title">SnOpX لايف • %1$s</string>
+    <string name="notif_call_voice_text">مكالمة صوتية نشطة — اضغط للعودة</string>
+    <string name="notif_call_video_text">مكالمة فيديو نشطة — اضغط للعودة</string>
+    <string name="notif_call_screen_text">جاري مشاركة شاشتك لايف عبر الوايفاي</string>
+    <string name="notif_standby_text">مكالمة الوايفاي جاهزة في الخلفية</string>
+
+    <!-- Web & Remote -->
+    <string name="nav_web_remote">عن بُعد</string>
+    <string name="web_title">المتصفح وعن بُعد</string>
+    <string name="web_portal_section">بوابة المتصفح</string>
+    <string name="web_portal_desc">افتح تطبيق SnOpX Chat في متصفح أي كمبيوتر أو آيفون أو تابلت بدون تثبيت.</string>
+    <string name="web_portal_running">الخادم يعمل لايف</string>
+    <string name="web_portal_stopped">الخادم متوقف</string>
+    <string name="web_portal_start">تشغيل رابط المتصفح</string>
+    <string name="web_portal_stop">إيقاف الخادم</string>
+    <string name="web_portal_open">فتح</string>
+    <string name="web_portal_share">مشاركة</string>
+    <string name="web_portal_visitors">الزوار: %1$d</string>
+    <string name="web_portal_pin_toggle">حماية برمز PIN</string>
+    <string name="web_portal_pin_label">الرمز: %1$s</string>
+    <string name="web_portal_new_pin">رمز جديد</string>
+    <string name="web_url_copied">تم نسخ الرابط</string>
+    <string name="remote_my_code_section">كود الدعوة الخاص بك</string>
+    <string name="remote_my_code_desc">شارك هذا الكود مع صديقك البعيد (يدعم عنوان IP عام، دومين DDNS، أو Tailscale/ZeroTier).</string>
+    <string name="remote_host_label">عنوان IP أو دومينك (اختياري)</string>
+    <string name="remote_code_copied">تم نسخ كود الدعوة</string>
+    <string name="remote_join_section">الدخول مع صديقك البعيد</string>
+    <string name="remote_join_desc">الصق كود SNX:// الخاص بصديقك أو عنوان IP/دومين مباشر أو VPN مثل Tailscale/ZeroTier.</string>
+    <string name="remote_join_input_label">كود SNX:// أو host:port</string>
+    <string name="remote_join_button">اتصال بالصديق</string>
+    <string name="remote_invalid_code">أدخل كود SNX:// أو عنوان IP/نطاق صحيح</string>
+    <string name="remote_joined_toast">تمت إضافة صديقك البعيد!</string>
+    <string name="remote_no_cloud_note">بما أنه تم تخطي إعداد Firebase السحابي، يعمل الاتصال البعيد مباشرة عبر أكواد SNX:// أو شبكات VPN (مثل Tailscale/ZeroTier) أو فتح المنفذ أو مشاركة رابط المتصفح (منفذ 8080) عبر نفق مثل Cloudflare أو ngrok.</string>
+</resources>

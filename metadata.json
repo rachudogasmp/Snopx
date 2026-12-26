@@ -1,0 +1,6 @@
+{
+  "name": "SnOpX Chat",
+  "description": "Fast red-and-black Wi-Fi chat, voice, video calls & live screen sharing optimized for low-end devices and background gaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

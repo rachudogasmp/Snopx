@@ -1,0 +1,170 @@
+<resources>
+    <string name="app_name">SnOpX Chat</string>
+
+    <!-- Navigation -->
+    <string name="nav_radar">Radar</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Radar / Discovery -->
+    <string name="radar_title">Wi-Fi Radar</string>
+    <string name="radar_subtitle">Local LAN &amp; Hotspot • Zero Internet</string>
+    <string name="radar_your_ip">Your IP</string>
+    <string name="radar_wifi_connected">Wi-Fi Active</string>
+    <string name="radar_wifi_waiting">Connect to Wi-Fi or Hotspot</string>
+    <string name="radar_scan_now">Scan</string>
+    <string name="radar_scanning">Scanning LAN…</string>
+    <string name="radar_direct_connect">Direct IP</string>
+    <string name="radar_nearby_friends">Nearby Friends (%1$d)</string>
+    <string name="radar_empty_title">No friends detected yet</string>
+    <string name="radar_empty_body">Open SnOpX Chat on your friend\'s phone over the same Wi-Fi network or hotspot, or connect by IP.</string>
+    <string name="radar_copied_ip">IP address copied</string>
+    <string name="radar_connect_dialog_title">Connect by IP Address</string>
+    <string name="radar_connect_ip_label">Friend IP (e.g. 192.168.1.15)</string>
+    <string name="radar_connect_name_label">Nickname (optional)</string>
+    <string name="radar_connect_action">Connect</string>
+    <string name="radar_invalid_ip">Enter a valid IPv4 address</string>
+    <string name="radar_ping_ms">%1$d ms</string>
+    <string name="radar_status_online">Ready</string>
+    <string name="radar_status_in_call">In Call</string>
+    <string name="radar_status_sharing">Sharing</string>
+    <string name="radar_lite_badge">LITE</string>
+
+    <!-- Actions -->
+    <string name="action_chat">Chat</string>
+    <string name="action_voice_call">Voice</string>
+    <string name="action_video_call">Video</string>
+    <string name="action_share_screen">Share</string>
+    <string name="action_stop_share">Stop Share</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_send">Send</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_end_call">End Call</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="action_camera_on">Cam On</string>
+    <string name="action_camera_off">Cam Off</string>
+    <string name="action_flip_camera">Flip</string>
+    <string name="action_speaker">Speaker</string>
+    <string name="action_earpiece">Earpiece</string>
+    <string name="action_pip_mode">Game Mode</string>
+    <string name="action_return_call">Return</string>
+
+    <!-- Chats -->
+    <string name="chats_title">Conversations</string>
+    <string name="chats_empty_title">No chats yet</string>
+    <string name="chats_empty_body">Pick a friend from the Wi-Fi Radar to start chatting instantly over local network.</string>
+    <string name="chat_message_hint">Type a message…</string>
+    <string name="chat_typing">Typing…</string>
+    <string name="chat_connected">LAN Direct</string>
+    <string name="chat_offline">Waiting on Wi-Fi</string>
+    <string name="chat_no_messages">Say hello! Messages stay on your local Wi-Fi and device.</string>
+    <string name="chat_clear_confirm_title">Clear chat history?</string>
+    <string name="chat_clear_confirm_body">All local messages in this chat will be deleted.</string>
+
+    <!-- Live Hub -->
+    <string name="live_title">Live Hub</string>
+    <string name="live_subtitle">Voice, Video &amp; Screen Share over Wi-Fi</string>
+    <string name="live_select_peer">Select a Friend</string>
+    <string name="live_no_peer_hint">No active friend discovered yet. Use Radar or Direct IP to link up.</string>
+    <string name="live_quick_voice">Start Voice Call</string>
+    <string name="live_quick_video">Start Video Call</string>
+    <string name="live_quick_screen">Live Screen Share</string>
+    <string name="live_bg_mode_title">Stay Live While Gaming</string>
+    <string name="live_bg_mode_body">SnOpX keeps your voice, video, and screen share alive in the background with a persistent call notification and Picture-in-Picture mini window when you switch to a game.</string>
+    <string name="live_active_banner">LIVE SESSION</string>
+    <string name="live_sharing_you">You are sharing your screen live</string>
+    <string name="live_viewing_peer">Viewing %1$s\'s live screen</string>
+    <string name="live_call_ringing">Calling %1$s…</string>
+    <string name="live_call_incoming">Incoming Wi-Fi Call</string>
+    <string name="live_call_incoming_video">Incoming Video Call</string>
+    <string name="live_call_connecting">Connecting…</string>
+    <string name="live_call_live">LIVE</string>
+    <string name="live_call_ended">Call ended</string>
+    <string name="live_call_declined">Call declined</string>
+    <string name="live_call_failed">Could not reach friend on Wi-Fi</string>
+    <string name="live_fps_badge">%1$d FPS</string>
+    <string name="live_kbps_badge">%1$d KB/s</string>
+    <string name="live_cam_waiting">Waiting for friend\'s video…</string>
+    <string name="live_voice_active">Voice Live in Background</string>
+    <string name="live_permissions_needed">Allow microphone and camera permissions for live calls.</string>
+    <string name="live_screen_permission_denied">Screen sharing permission was canceled.</string>
+    <string name="live_pip_unavailable">Picture-in-Picture is not supported on this device.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_profile_section">Player Profile</string>
+    <string name="settings_nickname_label">Display Name</string>
+    <string name="settings_device_id">Device ID: %1$s</string>
+    <string name="settings_language_section">Language</string>
+    <string name="settings_lang_system">System Default</string>
+    <string name="settings_lang_ar">العربية (Arabic)</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_fr">Français</string>
+    <string name="settings_lang_es">Español</string>
+    <string name="settings_perf_section">Device Performance Mode</string>
+    <string name="settings_perf_subtitle">Optimized for low-end phones &amp; low game lag</string>
+    <string name="perf_ultra_lite_title">Ultra-Lite</string>
+    <string name="perf_ultra_lite_desc">Weak devices • 8kHz audio • 160×120 @ 8fps • Low RAM</string>
+    <string name="perf_balanced_title">Balanced</string>
+    <string name="perf_balanced_desc">Standard • 16kHz audio • 320×240 @ 15fps • Smooth</string>
+    <string name="perf_hd_title">Gaming HD</string>
+    <string name="perf_hd_desc">High speed Wi-Fi • 24kHz audio • 480×360 @ 22fps</string>
+    <string name="settings_reduce_anim">Reduce Animations</string>
+    <string name="settings_reduce_anim_desc">Save battery &amp; CPU on older phones</string>
+    <string name="settings_gaming_section">Background Gaming Mode</string>
+    <string name="settings_auto_pip">Auto Picture-in-Picture</string>
+    <string name="settings_auto_pip_desc">Keep video floating when you exit to open a game</string>
+    <string name="settings_speaker_default">Speakerphone by Default</string>
+    <string name="settings_speaker_default_desc">Route call audio through speaker during games</string>
+    <string name="settings_network_section">Network Info</string>
+    <string name="settings_ports_info">UDP 45678 / TCP 45679 / Media 45680–45682</string>
+    <string name="settings_clear_all_chats">Clear All Local Chats</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Live Calls &amp; Screen Share</string>
+    <string name="notif_channel_desc">Keeps SnOpX Chat calls active while gaming or using other apps.</string>
+    <string name="notif_call_title">SnOpX Live • %1$s</string>
+    <string name="notif_call_voice_text">Voice call active — tap to return</string>
+    <string name="notif_call_video_text">Video call active — tap to return</string>
+    <string name="notif_call_screen_text">Sharing your screen live over Wi-Fi</string>
+    <string name="notif_standby_text">Wi-Fi call ready in background</string>
+
+    <!-- Web & Remote -->
+    <string name="nav_web_remote">Web</string>
+    <string name="web_title">Browser &amp; Remote</string>
+    <string name="web_portal_section">Browser Web Portal</string>
+    <string name="web_portal_desc">Open SnOpX Chat in any PC, iPhone, or tablet browser — no install needed.</string>
+    <string name="web_portal_running">Server Live</string>
+    <string name="web_portal_stopped">Server Off</string>
+    <string name="web_portal_start">Start Browser Server</string>
+    <string name="web_portal_stop">Stop Server</string>
+    <string name="web_portal_open">Open</string>
+    <string name="web_portal_share">Share</string>
+    <string name="web_portal_visitors">Visitors: %1$d</string>
+    <string name="web_portal_pin_toggle">Protect with PIN</string>
+    <string name="web_portal_pin_label">PIN: %1$s</string>
+    <string name="web_portal_new_pin">New PIN</string>
+    <string name="web_url_copied">Link copied</string>
+    <string name="remote_my_code_section">Your Remote Invite Code</string>
+    <string name="remote_my_code_desc">Share this code with a remote friend (supports Tailscale/ZeroTier IP, public IP, or DDNS hostname).</string>
+    <string name="remote_host_label">Your IP or Domain (optional)</string>
+    <string name="remote_code_copied">Invite code copied</string>
+    <string name="remote_join_section">Join Remote Friend</string>
+    <string name="remote_join_desc">Paste a friend\'s SNX:// invite code, public IP, DDNS domain, or VPN IP (e.g. Tailscale/ZeroTier).</string>
+    <string name="remote_join_input_label">SNX:// code or host:port</string>
+    <string name="remote_join_button">Connect Friend</string>
+    <string name="remote_invalid_code">Enter a valid SNX:// code, IP, or hostname</string>
+    <string name="remote_joined_toast">Remote friend added!</string>
+    <string name="remote_no_cloud_note">Since Firebase cloud setup was declined, remote connections work directly via SNX:// invite codes, VPN (Tailscale/ZeroTier), port forwarding, or tunneling the browser URL (port 8080).</string>
+</resources>
